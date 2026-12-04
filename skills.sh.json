@@ -1,0 +1,11 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Tooling",
+      "description": "Skills for publishing and managing Agent Skills.",
+      "skills": ["skill-sync"]
+    }
+  ]
+}
